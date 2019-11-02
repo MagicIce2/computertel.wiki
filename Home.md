@@ -1,1 +1,1 @@
-Welcome to the computertel wiki!
+upload pictures! The image is used in markdown
